@@ -7,16 +7,16 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0a011a">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root { --accent: #725bfa; --accent-text: #a596ff; --surface: #28243f; --iron: #53515f; --fog: #9fa1ae; }
+:root { --accent: #725bfa; --accent-text: #a596ff; --surface: #262626; --iron: #525252; --fog: #a3a3a3; }
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  background: #0a011a;
+  background: #0a0a0a;
   color: #f4f4f5;
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   font-feature-settings: 'cv02','cv03','cv04','cv11';
@@ -34,12 +34,12 @@ nav {
   pointer-events: auto; width: 100%; max-width: 1060px; height: 60px;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: 0 8px 0 20px; border-radius: 16px;
-  background: rgba(26,20,48,.72); backdrop-filter: blur(18px) saturate(1.6); -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  background: rgba(24,24,24,.72); backdrop-filter: blur(18px) saturate(1.6); -webkit-backdrop-filter: blur(18px) saturate(1.6);
   border: 1px solid rgba(255,255,255,.08);
   box-shadow: 0 10px 40px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.05);
   transition: background .3s, border-color .3s;
 }
-.nav-wrap.scrolled nav { background: rgba(14,6,32,.9); border-color: rgba(255,255,255,.1); }
+.nav-wrap.scrolled nav { background: rgba(14,14,14,.9); border-color: rgba(255,255,255,.1); }
 .logo { color: #f4f4f5; }
 .nav-links { position: relative; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.05); }
 .nav-links a {
@@ -49,8 +49,8 @@ nav {
   transition: color .25s;
 }
 .nav-links a sup { font-family: 'JetBrains Mono', monospace; font-size: 9.5px; color: rgba(255,255,255,.38); transition: color .25s; }
-.nav-links a:hover, .nav-links a.active { color: #0a011a; }
-.nav-links a:hover sup, .nav-links a.active sup { color: rgba(10,1,26,.55); }
+.nav-links a:hover, .nav-links a.active { color: #0a0a0a; }
+.nav-links a:hover sup, .nav-links a.active sup { color: rgba(10,10,10,.55); }
 .nav-ind {
   position: absolute; z-index: 0; top: 4px; height: 36px; left: 0; width: 0;
   background: var(--accent); border-radius: 9px; opacity: 0;
@@ -61,11 +61,11 @@ nav {
 .avail-dot { width: 7px; height: 7px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 0 3px rgba(34,197,94,.18); animation: pulse 2.5s ease-in-out infinite; }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 8px 0 16px;
-  border-radius: 11px; background: #f4f4f5; color: #0a011a; text-decoration: none;
+  border-radius: 11px; background: #f4f4f5; color: #0a0a0a; text-decoration: none;
   font-size: 13.5px; font-weight: 700; transition: background .2s;
 }
 .nav-cta:hover { background: var(--accent); }
-.nav-cta i { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; background: #0a011a; color:var(--accent-text); transition: transform .25s; }
+.nav-cta i { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; background: #0a0a0a; color:var(--accent-text); transition: transform .25s; }
 .nav-cta:hover i { transform: rotate(-45deg); }
 .nav-burger { display: none; width: 44px; height: 44px; border-radius: 11px; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.04); color: #f4f4f5; cursor: pointer; align-items: center; justify-content: center; }
 .nav-burger span, .nav-burger span::before { display: block; width: 18px; height: 1.6px; background: currentColor; border-radius: 2px; transition: transform .3s; position: relative; }
@@ -75,7 +75,7 @@ nav {
 .nav-burger[aria-expanded="true"] span::before { transform: translateY(-6px) rotate(-90deg); width: 18px; }
 
 #mmenu {
-  position: fixed; inset: 0; z-index: 99; background: rgba(10,1,26,.97); backdrop-filter: blur(10px);
+  position: fixed; inset: 0; z-index: 99; background: rgba(10,10,10,.97); backdrop-filter: blur(10px);
   display: flex; flex-direction: column; justify-content: center; padding: 6rem 1.5rem 2rem;
   opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
 }
@@ -118,7 +118,7 @@ p, li { font-weight: 400; line-height: 1.8; }
 
 /* ── CARD ── */
 .card {
-  background: #151029; border: 1px solid rgba(255,255,255,.07);
+  background: #141414; border: 1px solid rgba(255,255,255,.07);
   border-radius: 14px; transition: border-color .25s, transform .25s, box-shadow .25s;
 }
 .card:hover { border-color: rgba(255,255,255,.18); box-shadow: 0 20px 60px rgba(0,0,0,.5); }
@@ -159,7 +159,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .proj-media:hover video { opacity: 1; }
 .proj-play {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
-  width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #0a011a;
+  width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #0a0a0a;
   display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.4);
   transition: transform .2s;
 }
@@ -172,34 +172,76 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   padding: 6rem 2rem 5rem; text-align: center;
   display: flex; flex-direction: column; align-items: center; gap: 2.5rem;
 }
-.hero-photo { position: relative; width: min(300px, 78vw); }
-.hero-photo::before {
-  /* offset lime outline behind the photo */
-  content: ''; position: absolute; inset: 0; transform: translate(14px, 14px);
-  border: 1.5px solid rgba(114,91,250,.45); border-radius: 26px;
-}
-.hero-photo-frame {
-  position: relative; aspect-ratio: 4/5; border-radius: 26px; overflow: hidden;
-  background: #151029; border: 1px solid rgba(255,255,255,.1);
-  box-shadow: 0 30px 80px rgba(0,0,0,.55);
-}
-.hero-photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
-.hero-photo-frame::after {
-  content: ''; position: absolute; inset: auto 0 0 0; height: 40%;
-  background: linear-gradient(to top, rgba(10,1,26,.75), transparent); pointer-events: none;
-}
+.hero-photo { position: relative; width: min(360px, 88vw); }
+/* 3D portrait stage */
+.h3d { position: relative; aspect-ratio: 1 / 1.08; perspective: 1100px; }
+.h3d-scene { position: absolute; inset: 0; transform-style: preserve-3d;
+  transform: rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.h3d-scene > * { position: absolute; }
+.h3d-glow { inset: 8% 4% 18%; border-radius: 50%; transform: translateZ(-120px) scale(1.25);
+  background: radial-gradient(circle, rgba(114,91,250,.55) 0%, rgba(114,91,250,.18) 45%, transparent 70%); filter: blur(30px); }
+.h3d-disc { left: 9%; right: 9%; top: 22%; aspect-ratio: 1; border-radius: 50%; transform: translateZ(-60px);
+  background:
+    radial-gradient(circle at 35% 30%, rgba(165,150,255,.55), rgba(114,91,250,.35) 40%, rgba(40,20,110,.55) 72%, rgba(10,10,10,.9) 100%);
+  box-shadow: inset 0 0 0 1px rgba(165,150,255,.35), inset -20px -30px 60px rgba(10,10,10,.6), 0 0 80px rgba(114,91,250,.35); overflow: hidden; }
+.h3d-disc::after { content: ''; position: absolute; inset: 0; border-radius: 50%; opacity: .35;
+  background-image: linear-gradient(rgba(255,255,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.18) 1px, transparent 1px);
+  background-size: 26px 26px; -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 30%, transparent 75%); mask-image: radial-gradient(circle at 50% 40%, #000 30%, transparent 75%); }
+.h3d-ring { left: -4%; right: -4%; top: 34%; aspect-ratio: 1; transform: translateZ(0) rotateX(74deg); }
+.h3d-ring.back { clip-path: inset(0 0 50% 0); }
+.h3d-ring.front { clip-path: inset(50% 0 0 0); }
+.h3d-ring i { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid rgba(165,150,255,.55);
+  box-shadow: 0 0 18px rgba(114,91,250,.5), inset 0 0 18px rgba(114,91,250,.35); animation: spin 14s linear infinite; }
+.h3d-ring i::before, .h3d-ring i::after { content: ''; position: absolute; width: 14px; height: 14px; border-radius: 50%;
+  background: #c9bfff; box-shadow: 0 0 14px 4px rgba(165,150,255,.9); }
+.h3d-ring i::before { top: -7px; left: calc(50% - 7px); }
+.h3d-ring i::after { bottom: -7px; left: calc(50% - 7px); width: 9px; height: 9px; }
+.h3d-ring.r2 { left: 6%; right: 6%; top: 40%; transform: translateZ(0) rotateX(74deg) rotateY(-14deg); }
+.h3d-ring.r2 i { border-style: dashed; border-color: rgba(255,255,255,.22); box-shadow: none; animation: spinR 22s linear infinite; }
+.h3d-ring.r2 i::before { background: #22d3ee; box-shadow: 0 0 12px 3px rgba(34,211,238,.8); width: 10px; height: 10px; top: -5px; }
+.h3d-ring.r2 i::after { display: none; }
+@property --spot { syntax: '<length>'; inherits: true; initial-value: 0px; }
+.h3d-person { left: 0; right: 0; bottom: 0; width: 100%; transform: translateZ(10px); --mx: 50%; --my: 40%;
+  transition: --spot .45s cubic-bezier(.2,.7,.2,1);
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); }
+.h3d-person img { display: block; width: 100%; height: auto; pointer-events: none; user-select: none; }
+.h3d-person .bw { filter: grayscale(1) contrast(1.08) drop-shadow(0 20px 40px rgba(0,0,0,.55)); }
+/* colour copy, visible only inside a soft circle around the cursor */
+.h3d-person .clr { position: absolute; inset: 0;
+  -webkit-mask-image: radial-gradient(circle var(--spot) at var(--mx) var(--my), #000 55%, transparent 100%);
+          mask-image: radial-gradient(circle var(--spot) at var(--mx) var(--my), #000 55%, transparent 100%); }
+.h3d-person.spot-on { --spot: 95px; }
+.h3d-chip { transform: translateZ(80px); }
+.h3d-chip span { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 12px; white-space: nowrap;
+  background: rgba(24,24,24,.62); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.14); box-shadow: 0 12px 30px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.08);
+  font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #f4f4f5; animation: float 5s ease-in-out infinite; }
+.h3d-chip b { color: var(--accent-text); font-weight: 500; }
+.h3d-chip.c1 { top: 18%; left: -6%; }
+.h3d-chip.c2 { top: 36%; right: -8%; transform: translateZ(110px); }
+.h3d-chip.c2 span { animation-delay: -1.7s; }
+.h3d-chip.c3 { top: 64%; right: -2%; transform: translateZ(60px); }
+.h3d-chip.c3 span { animation-delay: -3.2s; }
 .hero-photo-badge {
-  position: absolute; left: 14px; bottom: 14px; z-index: 1;
+  position: absolute; left: 4%; bottom: 6%; z-index: 1; transform: translateZ(90px);
   display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px;
-  background: rgba(10,1,26,.7); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12);
+  background: rgba(10,10,10,.7); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12);
   font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #f4f4f5;
+}
+@media (max-width: 520px) {
+  .h3d-chip span { font-size: 10.5px; padding: 6px 10px; }
+  .h3d-chip.c1 { left: -2%; } .h3d-chip.c2 { right: 3%; } .h3d-chip.c3 { right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .h3d-ring i, .h3d-chip span { animation: none; }
+  .h3d-scene { transition: none; }
 }
 @media (min-width: 960px) {
   .hero-inner {
     display: grid; grid-template-columns: 1.15fr .85fr; align-items: center;
     gap: 4.5rem; text-align: left; padding-top: 7rem;
   }
-  .hero-photo { order: 2; width: 100%; max-width: 440px; justify-self: end; }
+  .hero-photo { order: 2; width: 100%; max-width: 470px; justify-self: end; }
   .hero-text > div { justify-content: flex-start !important; }
   .hero-text p { margin-left: 0 !important; }
   .hero-text h1 { font-size: clamp(4rem, 7.2vw, 6.8rem) !important; }
@@ -228,7 +270,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .skill-card {
   counter-increment: sk; position: relative; width: 290px; min-height: 330px; overflow: hidden;
   padding: 1.75rem; display: flex; flex-direction: column;
-  background: linear-gradient(160deg, #1b1533 0%, #120c26 100%);
+  background: linear-gradient(160deg, #1b1b1b 0%, #121212 100%);
 }
 .skill-card::before {
   content: counter(sk, decimal-leading-zero); position: absolute; top: 1.4rem; right: 1.5rem;
@@ -242,7 +284,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .skills-track .skill-card.is-active { border-color: rgba(114,91,250,.55); box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(114,91,250,.25), 0 0 60px rgba(114,91,250,.18); }
 
 /* Project cards in the track; the centred one is "active" */
-.proj-track .proj { width: 360px; background: linear-gradient(170deg, #1a1431 0%, #110b24 100%); }
+.proj-track .proj { width: 360px; background: linear-gradient(170deg, #1a1a1a 0%, #111111 100%); }
 .proj-track .proj.is-active { border-color: rgba(114,91,250,.55); box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(114,91,250,.25), 0 0 60px rgba(114,91,250,.18); }
 .proj-track .proj-media { aspect-ratio: auto; height: 210px; }
 
@@ -262,8 +304,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .vt:hover, .vt:focus-visible { transform: rotateY(0) rotateX(0) scale(1.03); border-color: rgba(165,150,255,.6); box-shadow: 0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(114,91,250,.4), 0 0 90px rgba(114,91,250,.35); }
 .vt video { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* solid fade over the bottom hides the captions burned into the videos */
-.vt-shade { position: absolute; inset: 0; background: linear-gradient(to top, #0a011a 0%, rgba(10,1,26,.97) 30%, rgba(10,1,26,.55) 45%, transparent 62%); transition: opacity .4s; }
-.vt-wide .vt-shade { background: linear-gradient(to top, #0a011a 0%, rgba(10,1,26,.96) 28%, rgba(10,1,26,.5) 48%, transparent 66%); }
+.vt-shade { position: absolute; inset: 0; background: linear-gradient(to top, #0a0a0a 0%, rgba(10,10,10,.97) 30%, rgba(10,10,10,.55) 45%, transparent 62%); transition: opacity .4s; }
+.vt-wide .vt-shade { background: linear-gradient(to top, #0a0a0a 0%, rgba(10,10,10,.96) 28%, rgba(10,10,10,.5) 48%, transparent 66%); }
 .vt-play {
   position: absolute; right: 1.1rem; bottom: 1.1rem; width: 54px; height: 54px; border-radius: 50%; z-index: 1;
   display: flex; align-items: center; justify-content: center; background: var(--accent); color: #fff; padding-left: 3px;
@@ -284,59 +326,69 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .vt-wide .vt-q { font-size: 17px; }
 }
 
-/* ── REVIEWS: two-row 3D marquee ── */
-.rv-wall { perspective: 1200px; display: flex; flex-direction: column; gap: 1.1rem;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-          mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
-.rv-row { transform: rotateX(10deg) rotateZ(-1.5deg); transform-style: preserve-3d; }
-.rv-row.rv-r { transform: rotateX(10deg) rotateZ(-1.5deg) translateX(-180px); }
-.rv-strip { display: flex; align-items: flex-start; gap: 1.1rem; width: max-content; padding: .75rem 0; animation: rvScroll 70s linear infinite; }
-.rv-r .rv-strip { animation-direction: reverse; animation-duration: 80s; }
-.rv-wall:hover .rv-strip, .rv-wall:focus-within .rv-strip { animation-play-state: paused; }
-@keyframes rvScroll { to { transform: translateX(-50%); } }
-.rv-row.rv-extra { display: none; }
-@media (max-width: 720px) { .rv-row.rv-extra { display: block; } }
-.rv-card { width: 360px; padding: 1.5rem 1.6rem; margin: 0; background: linear-gradient(165deg, #1a1431, #110b24); }
-.rv-stars { color: #ffc94d; font-size: 14px; letter-spacing: 3px; margin-bottom: .9rem; display: flex; align-items: center; gap: 8px; }
-.rv-stars span { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0; color: rgba(255,255,255,.7); }
-.rv-card blockquote { font-size: 14.5px; line-height: 1.7; color: rgba(255,255,255,.82); margin: 0 0 1.2rem; }
-.rv-card blockquote::before { content: '\201C'; } .rv-card blockquote::after { content: '\201D'; }
-.rv-card figcaption { display: flex; align-items: center; gap: 12px; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.07); }
-.rv-av { width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #fff; background: linear-gradient(135deg, #8f7dff, #4a31c9); }
+/* ── REVIEWS: 3D orbit carousel ── */
+.orb { --cw: 360px; --ch: 400px; position: relative; height: calc(var(--ch) + 150px); margin-top: 2rem;
+  perspective: 1500px; perspective-origin: 50% 35%; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; outline: none;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+          mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
+.orb:active { cursor: grabbing; }
+.orb:focus-visible .orb-card.is-front { outline: 2px solid var(--accent); outline-offset: 4px; }
+.orb-floor { position: absolute; left: 50%; bottom: 40px; width: min(1100px, 140%); height: 220px; transform: translateX(-50%); pointer-events: none;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(114,91,250,.28), rgba(114,91,250,.08) 45%, transparent 70%); filter: blur(10px); }
+.orb-floor::after { content: ''; position: absolute; inset: 20% 10% 0; opacity: .5;
+  background-image: linear-gradient(rgba(165,150,255,.22) 1px, transparent 1px), linear-gradient(90deg, rgba(165,150,255,.22) 1px, transparent 1px);
+  background-size: 44px 44px; transform: perspective(400px) rotateX(70deg); transform-origin: 50% 0;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 0, #000 20%, transparent 70%); mask-image: radial-gradient(ellipse at 50% 0, #000 20%, transparent 70%); }
+.orb-stage { position: absolute; left: 50%; top: 10px; width: var(--cw); height: var(--ch); margin-left: calc(var(--cw) / -2);
+  transform-style: preserve-3d; transform: translateZ(calc(var(--R, 900px) * -1)) rotateX(-3deg); }
+.orb-ring { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
+.orb-card { position: absolute; inset: 0; margin: 0; display: flex; flex-direction: column; padding: 1.6rem 1.7rem 1.4rem;
+  border-radius: 22px; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: linear-gradient(160deg, rgba(30,30,30,.96), rgba(14,14,14,.98));
+  border: 1px solid rgba(255,255,255,.08); box-shadow: 0 30px 60px rgba(0,0,0,.5);
+  transition: border-color .5s, box-shadow .5s; }
+.orb-card::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .5s;
+  background: radial-gradient(120% 70% at 0% 0%, rgba(114,91,250,.22), transparent 60%); }
+.orb-card.is-front { border-color: rgba(165,150,255,.45); box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 60px rgba(114,91,250,.28); }
+.orb-card.is-front::before { opacity: 1; }
+.orb-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: .4rem; }
+.orb-mark { font-family: 'Space Grotesk', sans-serif; font-size: 64px; line-height: .8; height: 34px; color: var(--accent);
+  text-shadow: 0 0 24px rgba(114,91,250,.6); }
+.orb-stars { color: var(--accent-text); font-size: 13px; letter-spacing: 3px; }
+.orb-card blockquote { position: relative; font-size: 14.5px; line-height: 1.68; color: rgba(255,255,255,.84); margin: .4rem 0 1rem;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 11; overflow: hidden; }
+.orb-card.orb-short blockquote { font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.35; font-weight: 600; letter-spacing: -.3px; color: #f4f4f5; }
+.orb-card figcaption { position: relative; margin-top: auto; display: flex; align-items: center; gap: 12px; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.07); }
+.orb-badge { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: rgba(255,255,255,.5); white-space: nowrap; }
+.rv-av { width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #fff; background: linear-gradient(135deg, #8f7dff, #4a31c9); box-shadow: 0 0 0 3px rgba(114,91,250,.15); }
 .rv-who { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.rv-who strong { font-size: 14px; font-weight: 600; color: #f4f4f5; }
-.rv-who > span { font-size: 12.5px; color: rgba(255,255,255,.62); display: flex; align-items: center; gap: 7px; }
+.rv-who strong { font-size: 14px; font-weight: 600; color: #f4f4f5; overflow: hidden; text-overflow: ellipsis; }
+.rv-who > span { font-size: 12.5px; color: rgba(255,255,255,.62); display: flex; align-items: center; gap: 7px; white-space: nowrap; }
 .rv-who b { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 500; padding: 1px 5px; border-radius: 4px; background: rgba(114,91,250,.18); color: var(--accent-text); }
-/* Phones: a tilted 3D wall with three rows of reviews sliding sideways in alternate directions */
+.orb-ctrl { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; align-items: center; gap: 18px; z-index: 2; }
+.orb-btn { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+  color: #f4f4f5; background: rgba(24,24,24,.8); border: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(8px);
+  transition: background .25s, border-color .25s, transform .25s; }
+.orb-btn:hover { background: var(--accent); border-color: var(--accent); transform: scale(1.06); }
+.orb-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.orb-count { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: rgba(255,255,255,.5); min-width: 64px; text-align: center; }
+.orb-count b { color: #f4f4f5; font-weight: 500; font-size: 14px; }
+.orb-hint { position: absolute; right: 12%; bottom: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: rgba(255,255,255,.35); letter-spacing: 1px; }
 @media (max-width: 720px) {
-  .rv-wall {
-    gap: 14px; padding: 1rem 0;
-    transform: perspective(1000px) rotateX(14deg) rotateZ(-6deg) scale(1.12); transform-origin: 50% 50%;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
-            mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
-  }
-  .rv-row, .rv-row.rv-r { transform: none; }
-  .rv-strip { padding: 0; animation-duration: 60s; }
-  .rv-r .rv-strip { animation-duration: 70s; }
-  .rv-row.rv-extra .rv-strip { animation-direction: normal; animation-duration: 80s; }
-  .rv-row.rv-extra { opacity: .5; }
-  /* equal-height cards in each row, so no gaps open up between rows */
-  .rv-strip { align-items: stretch; }
-  .rv-card { width: 74vw; max-width: 300px; padding: 1.2rem 1.25rem; display: flex; flex-direction: column; }
-  .rv-card blockquote { font-size: 14px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; }
-  .rv-card figcaption { margin-top: auto; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .rv-row, .rv-row.rv-r { transform: none; overflow-x: auto; }
-  .rv-strip { animation: none; padding: .75rem 2rem; }
-  .rv-card[aria-hidden="true"] { display: none; }
+  .orb { --cw: min(68vw, 280px); --ch: 430px; perspective: 1100px;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); }
+  .orb-card { padding: 1.3rem 1.3rem 1.1rem; }
+  .orb-card blockquote { font-size: 14px; -webkit-line-clamp: 12; }
+  .orb-card.orb-short blockquote { font-size: 20px; }
+  .orb-badge { display: none; }
+  .orb-hint { display: none; }
 }
 
 /* ── 3D PROJECT ICONS ── */
 .pv {
   position: relative; height: 210px; display: flex; align-items: center; justify-content: center;
   perspective: 700px; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,.06);
-  background: radial-gradient(circle at 50% 60%, rgba(114,91,250,.22), transparent 62%), #0e0820;
+  background: radial-gradient(circle at 50% 60%, rgba(114,91,250,.22), transparent 62%), #0e0e0e;
 }
 .pv::before { /* faint grid floor */
   content: ''; position: absolute; inset: 45% -20% -40%; transform: perspective(300px) rotateX(62deg);
@@ -356,12 +408,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .pv .ln.dark { stroke: #1a0f3d; }
 .pv .bar { fill: #a596ff; transform-box: fill-box; transform-origin: bottom; }
 .pv .spark { fill: #fff; }
-.pv .wheel { fill: #0e0820; stroke: #d7cfff; stroke-width: 3; }
+.pv .wheel { fill: #0e0e0e; stroke: #d7cfff; stroke-width: 3; }
 .pv .type { fill: #1a0f3d; }
 .pv .wave { fill: none; stroke: #a596ff; stroke-width: 2; transform-box: fill-box; transform-origin: center; opacity: 0; }
 .pv .teeth { fill: none; stroke: #8a77ff; stroke-width: 10; stroke-dasharray: 7 6.15; }
 .pv .teeth.sm { stroke-width: 7; stroke-dasharray: 5 4; }
-.pv .hole { fill: #0e0820; }
+.pv .hole { fill: #0e0e0e; }
 .pv .spin, .pv .swivel, .pv .roll, .pv .pop, .pv .drop, .pv .pulse, .pv .swing { transform-box: fill-box; transform-origin: center; }
 
 /* animations: paused until the card is active or hovered */
@@ -453,7 +505,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .wave-bar {
   width: 1.5px; height: var(--bh); border-radius: 1px; transform-origin: bottom;
-  background: linear-gradient(to top, rgba(159,161,174,.15), rgba(165,150,255,.75));
+  background: linear-gradient(to top, rgba(163,163,163,.15), rgba(165,150,255,.75));
   transform: scaleY(0); transition: transform .9s cubic-bezier(.16,1,.3,1), background .3s;
 }
 .wave-bar.peak { width: 2px; background: linear-gradient(to top, rgba(114,91,250,.2), #a596ff); }
@@ -508,7 +560,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 /* ── BTN ── */
 .btn-primary {
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
-  background: var(--accent); color: #0a011a; padding: 13px 28px;
+  background: var(--accent); color: #0a0a0a; padding: 13px 28px;
   border-radius: 10px; font-size: 14px; font-weight: 700;
   text-decoration: none; transition: opacity .2s, transform .15s;
   border: none; cursor: pointer;
@@ -525,7 +577,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .btn-ghost:hover { border-color: rgba(255,255,255,.3); color: #fff; transform: translateY(-1px); }
 
 ::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: #0a011a; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
 ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
 
 /* VIDEO MODAL */
@@ -620,15 +672,29 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 <!-- ═══ HERO ═══ -->
 <section style="position:relative; min-height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden; padding-top:64px;">
   <canvas id="bg3d" style="position:absolute;inset:0;width:100%;height:100%;opacity:.55;"></canvas>
-  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 50% at 70% 35%, rgba(114,91,250,.22) 0%, transparent 70%), radial-gradient(ellipse 40% 40% at 15% 80%, rgba(40,36,63,.6) 0%, transparent 70%);pointer-events:none;"></div>
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 50% at 70% 35%, rgba(114,91,250,.22) 0%, transparent 70%), radial-gradient(ellipse 40% 40% at 15% 80%, rgba(38,38,38,.6) 0%, transparent 70%);pointer-events:none;"></div>
 
   <div class="hero-inner">
 
     <!-- Photo -->
     <div class="hero-photo fade-up fd1">
-      <div class="hero-photo-frame">
-        <img src="profile.jpg" alt="Portrait of Mohammed Bilal" width="1079" height="1079" fetchpriority="high">
-        <div class="hero-photo-badge"><span class="avail-dot" aria-hidden="true"></span>Open to work</div>
+      <div class="h3d" id="h3d">
+        <div class="h3d-scene">
+          <div class="h3d-glow" aria-hidden="true"></div>
+          <div class="h3d-disc" aria-hidden="true"></div>
+          <div class="h3d-ring r2 back" aria-hidden="true"><i></i></div>
+          <div class="h3d-ring back" aria-hidden="true"><i></i></div>
+          <div class="h3d-person" id="h3dPerson">
+            <img class="bw" src="profile-cutout.webp" alt="Portrait of Mohammed Bilal" width="1000" height="1039" fetchpriority="high">
+            <img class="clr" src="profile-cutout.webp" alt="" aria-hidden="true" width="1000" height="1039">
+          </div>
+          <div class="h3d-ring front" aria-hidden="true"><i></i></div>
+          <div class="h3d-ring r2 front" aria-hidden="true"><i></i></div>
+          <div class="h3d-chip c1" aria-hidden="true"><span><b>&#9670;</b> AI Agents</span></div>
+          <div class="h3d-chip c2" aria-hidden="true"><span><b>&#11041;</b> Web3</span></div>
+          <div class="h3d-chip c3" aria-hidden="true"><span><b>&lt;/&gt;</b> Full-Stack</span></div>
+          <div class="hero-photo-badge"><span class="avail-dot" aria-hidden="true"></span>Open to work</div>
+        </div>
       </div>
     </div>
 
@@ -684,7 +750,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 </section>
 
 <!-- ═══ STATS ═══ -->
-<div style="border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);background:#0a011a;">
+<div style="border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);background:#0a0a0a;">
   <div class="stats-grid" style="max-width:860px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);">
     <div style="padding:2rem 1rem;text-align:center;border-right:1px solid rgba(255,255,255,.06);">
       <div id="s1" style="font-size:2.2rem;font-weight:800;color:var(--accent-text);font-family:'JetBrains Mono',monospace;letter-spacing:-2px;">20+</div>
@@ -719,8 +785,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         With 3+ years of freelancing across 4 continents, I've delivered 20+ real-world projects spanning AI, full-stack, and Web3/crypto. I move fast using cutting-edge AI tools: Claude, Cursor, Gemini and OpenAI, and I don't stop until the client is happy.
       </p>
     </div>
-    <div style="background:#151029;border:1px solid rgba(255,255,255,.07);border-radius:14px;overflow:hidden;">
-      <div style="padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.05);display:flex;align-items:center;gap:7px;background:#100a22;">
+    <div style="background:#141414;border:1px solid rgba(255,255,255,.07);border-radius:14px;overflow:hidden;">
+      <div style="padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.05);display:flex;align-items:center;gap:7px;background:#101010;">
         <div style="width:10px;height:10px;border-radius:50%;background:#ef4444;"></div>
         <div style="width:10px;height:10px;border-radius:50%;background:#f59e0b;"></div>
         <div style="width:10px;height:10px;border-radius:50%;background:#22c55e;"></div>
@@ -1030,9 +1096,96 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     </button>
   </div>
 
-  <div class="rv-wall">
-      <div class="rv-row rv-l"><div class="rv-strip"><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammed delivered outstanding work on my chatbot project. He went beyond my expectations and ensured everything was implemented perfectly. Highly professional and strongly recommended!</blockquote><figcaption><span class="rv-av" aria-hidden="true">A</span><span class="rv-who"><strong>anum_danial</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>I worked with bilal on many projects. He's good and professional like always, understand the work, clear communication and I start getting sales within few days of launch and now my products are in Etsy Pick and bestsellers. I would definitely recommend him to anyone who is looking for a professional</blockquote><figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>douty98</strong><span><b>AU</b>Australia</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>He was a pleasure to work with, he listed items on my etsy account and went above and beyond by providing a logo and banner. The items he chose for my shop look really good quality and he provided reliable suppliers. It's too early to tell if these will convert into sales but I believe they will, so far so good.</blockquote><figcaption><span class="rv-av" aria-hidden="true">S</span><span class="rv-who"><strong>shinijames</strong><span><b>GB</b>United Kingdom</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammad did i really good job, He built a fully customised WhatsApp chatbot system for me with server and even helped me set up. I highly recommend him for project like these.</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gautammalik209</strong><span><b>IT</b>Italy</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Knows the job from start to finish, very professional, responds quickly, did an amazing job, thank you, highly recommend</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>getinetmouch</strong><span><b>IL</b>Israel</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Bilal is great to work with and his expertise is outstanding. We highly recommend his services.</blockquote><figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>deannak</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>thank you so much, excellent service</blockquote><figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>redabellaouchii</strong><span><b>MA</b>Morocco</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Great service will definitely be coming back.</blockquote><figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>robinexde</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Good job good job</blockquote><figcaption><span class="rv-av" aria-hidden="true">W</span><span class="rv-who"><strong>wuliewen280</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammed delivered outstanding work on my chatbot project. He went beyond my expectations and ensured everything was implemented perfectly. Highly professional and strongly recommended!</blockquote><figcaption><span class="rv-av" aria-hidden="true">A</span><span class="rv-who"><strong>anum_danial</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>I worked with bilal on many projects. He's good and professional like always, understand the work, clear communication and I start getting sales within few days of launch and now my products are in Etsy Pick and bestsellers. I would definitely recommend him to anyone who is looking for a professional</blockquote><figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>douty98</strong><span><b>AU</b>Australia</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>He was a pleasure to work with, he listed items on my etsy account and went above and beyond by providing a logo and banner. The items he chose for my shop look really good quality and he provided reliable suppliers. It's too early to tell if these will convert into sales but I believe they will, so far so good.</blockquote><figcaption><span class="rv-av" aria-hidden="true">S</span><span class="rv-who"><strong>shinijames</strong><span><b>GB</b>United Kingdom</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammad did i really good job, He built a fully customised WhatsApp chatbot system for me with server and even helped me set up. I highly recommend him for project like these.</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gautammalik209</strong><span><b>IT</b>Italy</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Knows the job from start to finish, very professional, responds quickly, did an amazing job, thank you, highly recommend</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>getinetmouch</strong><span><b>IL</b>Israel</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Bilal is great to work with and his expertise is outstanding. We highly recommend his services.</blockquote><figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>deannak</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>thank you so much, excellent service</blockquote><figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>redabellaouchii</strong><span><b>MA</b>Morocco</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Great service will definitely be coming back.</blockquote><figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>robinexde</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Good job good job</blockquote><figcaption><span class="rv-av" aria-hidden="true">W</span><span class="rv-who"><strong>wuliewen280</strong><span><b>US</b>United States</span></span></figcaption></figure></div></div>
-      <div class="rv-row rv-r"><div class="rv-strip"><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>This guy is really the one you need if you want Llm powered apps and chatbots! He went above and beyond to deliver the requirements .. set up the environment, explained how to fix the errors, and was very responsive and punctual. Highly recommended!</blockquote><figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jocodepal</strong><span><b>AE</b>United Arab Emirates</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammed is a very hard worker and I enjoy working with him. This project has taken a bit longer than we planned because I am an expert at user experience within design components. As such I asked him to revisit details and he did exactly as I asked. I am super grateful for him. He is a great developer. Thanks!</blockquote><figcaption><span class="rv-av" aria-hidden="true">L</span><span class="rv-who"><strong>lovelylj</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Excellent work! Muhammad Bilal was very helpful and responsive. Highly recommend!</blockquote><figcaption><span class="rv-av" aria-hidden="true">C</span><span class="rv-who"><strong>chamodsivantha</strong><span><b>CA</b>Canada</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>I wanted to take a moment to share how much I truly enjoyed working with him. His work went above and beyond our expectations, and the value he provided was exceptional. I also genuinely appreciated the opportunity to learn from him — it has helped me grow both personally and professionally as I continue working toward greater success. We are extremely grateful, and we look forward to partnering again in the future. Thank you once again for the outstanding experience.</blockquote><figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jewrine07</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Hi hired Mohammed to build a chatbot for my e-commerce, and he did a good job. There was back-and-forth redoing and fixing the bugs, but he was committed to getting it done well. I will recommend him.</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gillmore783</strong><span><b>GH</b>Ghana</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>A wonderful experience working with him. He is knowledgeable, hardworking, fast and delivers excellent work above and beyond expectations.</blockquote><figcaption><span class="rv-av" aria-hidden="true">B</span><span class="rv-who"><strong>babarali677</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>5 out of 5 based on communication and knowledge Bilal possesses. However, it's a little early to say if products are going to add value to my business. If you see another review from my side, then it will definitely work, so I will keep my hopes high and give Bilal strategy and product a try.</blockquote><figcaption><span class="rv-av" aria-hidden="true">Z</span><span class="rv-who"><strong>zeeahmed85</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>This is my second time working with Mohammed, and once again he did an excellent job. He understood my requirements clearly and delivered exactly what I wanted.</blockquote><figcaption><span class="rv-av" aria-hidden="true">A</span><span class="rv-who"><strong>anum_danial</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>This guy is really the one you need if you want Llm powered apps and chatbots! He went above and beyond to deliver the requirements .. set up the environment, explained how to fix the errors, and was very responsive and punctual. Highly recommended!</blockquote><figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jocodepal</strong><span><b>AE</b>United Arab Emirates</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Mohammed is a very hard worker and I enjoy working with him. This project has taken a bit longer than we planned because I am an expert at user experience within design components. As such I asked him to revisit details and he did exactly as I asked. I am super grateful for him. He is a great developer. Thanks!</blockquote><figcaption><span class="rv-av" aria-hidden="true">L</span><span class="rv-who"><strong>lovelylj</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Excellent work! Muhammad Bilal was very helpful and responsive. Highly recommend!</blockquote><figcaption><span class="rv-av" aria-hidden="true">C</span><span class="rv-who"><strong>chamodsivantha</strong><span><b>CA</b>Canada</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>I wanted to take a moment to share how much I truly enjoyed working with him. His work went above and beyond our expectations, and the value he provided was exceptional. I also genuinely appreciated the opportunity to learn from him — it has helped me grow both personally and professionally as I continue working toward greater success. We are extremely grateful, and we look forward to partnering again in the future. Thank you once again for the outstanding experience.</blockquote><figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jewrine07</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>Hi hired Mohammed to build a chatbot for my e-commerce, and he did a good job. There was back-and-forth redoing and fixing the bugs, but he was committed to getting it done well. I will recommend him.</blockquote><figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gillmore783</strong><span><b>GH</b>Ghana</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>A wonderful experience working with him. He is knowledgeable, hardworking, fast and delivers excellent work above and beyond expectations.</blockquote><figcaption><span class="rv-av" aria-hidden="true">B</span><span class="rv-who"><strong>babarali677</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>5 out of 5 based on communication and knowledge Bilal possesses. However, it's a little early to say if products are going to add value to my business. If you see another review from my side, then it will definitely work, so I will keep my hopes high and give Bilal strategy and product a try.</blockquote><figcaption><span class="rv-av" aria-hidden="true">Z</span><span class="rv-who"><strong>zeeahmed85</strong><span><b>US</b>United States</span></span></figcaption></figure><figure class="card rv-card" aria-hidden="true"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★<span>5.0</span></div><blockquote>This is my second time working with Mohammed, and once again he did an excellent job. He understood my requirements clearly and delivered exactly what I wanted.</blockquote><figcaption><span class="rv-av" aria-hidden="true">A</span><span class="rv-who"><strong>anum_danial</strong><span><b>PK</b>Pakistan</span></span></figcaption></figure></div></div>
+  <div class="orb" id="orb" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Client reviews, use left and right arrow keys to browse">
+    <div class="orb-floor" aria-hidden="true"></div>
+    <div class="orb-stage"><div class="orb-ring" id="orbRing">
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Mohammed delivered outstanding work on my chatbot project. He went beyond my expectations and ensured everything was implemented perfectly. Highly professional and strongly recommended!</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">A</span><span class="rv-who"><strong>anum_danial</strong><span><b>PK</b>Pakistan</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>I worked with bilal on many projects. He's good and professional like always, understand the work, clear communication and I start getting sales within few days of launch and now my products are in Etsy Pick and bestsellers. I would definitely recommend him to anyone who is looking for a professional</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>douty98</strong><span><b>AU</b>Australia</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>He was a pleasure to work with, he listed items on my etsy account and went above and beyond by providing a logo and banner. The items he chose for my shop look really good quality and he provided reliable suppliers. It's too early to tell if these will convert into sales but I believe they will, so far so good.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">S</span><span class="rv-who"><strong>shinijames</strong><span><b>GB</b>United Kingdom</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Mohammad did i really good job, He built a fully customised WhatsApp chatbot system for me with server and even helped me set up. I highly recommend him for project like these.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gautammalik209</strong><span><b>IT</b>Italy</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Knows the job from start to finish, very professional, responds quickly, did an amazing job, thank you, highly recommend</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>getinetmouch</strong><span><b>IL</b>Israel</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card orb-short">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Bilal is great to work with and his expertise is outstanding. We highly recommend his services.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">D</span><span class="rv-who"><strong>deannak</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card orb-short">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>thank you so much, excellent service</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>redabellaouchii</strong><span><b>MA</b>Morocco</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card orb-short">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Great service will definitely be coming back.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">R</span><span class="rv-who"><strong>robinexde</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card orb-short">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Good job good job</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">W</span><span class="rv-who"><strong>wuliewen280</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>This guy is really the one you need if you want Llm powered apps and chatbots! He went above and beyond to deliver the requirements .. set up the environment, explained how to fix the errors, and was very responsive and punctual. Highly recommended!</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jocodepal</strong><span><b>AE</b>United Arab Emirates</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Mohammed is a very hard worker and I enjoy working with him. This project has taken a bit longer than we planned because I am an expert at user experience within design components. As such I asked him to revisit details and he did exactly as I asked. I am super grateful for him. He is a great developer. Thanks!</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">L</span><span class="rv-who"><strong>lovelylj</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card orb-short">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Excellent work! Muhammad Bilal was very helpful and responsive. Highly recommend!</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">C</span><span class="rv-who"><strong>chamodsivantha</strong><span><b>CA</b>Canada</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>I wanted to take a moment to share how much I truly enjoyed working with him. His work went above and beyond our expectations, and the value he provided was exceptional. I also genuinely appreciated the opportunity to learn from him — it has helped me grow both personally and professionally as I continue working toward greater success. We are extremely grateful, and we look forward to partnering again in the future. Thank you once again for the outstanding experience.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">J</span><span class="rv-who"><strong>jewrine07</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>Hi hired Mohammed to build a chatbot for my e-commerce, and he did a good job. There was back-and-forth redoing and fixing the bugs, but he was committed to getting it done well. I will recommend him.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">G</span><span class="rv-who"><strong>gillmore783</strong><span><b>GH</b>Ghana</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>A wonderful experience working with him. He is knowledgeable, hardworking, fast and delivers excellent work above and beyond expectations.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">B</span><span class="rv-who"><strong>babarali677</strong><span><b>PK</b>Pakistan</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+      <figure class="orb-card">
+        <div class="orb-top"><span class="orb-mark" aria-hidden="true">&ldquo;</span><span class="orb-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+        <blockquote>5 out of 5 based on communication and knowledge Bilal possesses. However, it's a little early to say if products are going to add value to my business. If you see another review from my side, then it will definitely work, so I will keep my hopes high and give Bilal strategy and product a try.</blockquote>
+        <figcaption><span class="rv-av" aria-hidden="true">Z</span><span class="rv-who"><strong>zeeahmed85</strong><span><b>US</b>United States</span></span><span class="orb-badge">Verified · Fiverr</span></figcaption>
+      </figure>
+    </div></div>
+    <div class="orb-ctrl">
+      <button type="button" class="orb-btn" id="orbPrev" aria-label="Previous review"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <span class="orb-count" aria-live="polite"><b id="orbIdx">01</b> / 16</span>
+      <button type="button" class="orb-btn" id="orbNext" aria-label="Next review"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+    <p class="orb-hint" aria-hidden="true">drag to spin</p>
   </div>
 </section>
 
@@ -1045,21 +1198,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
     <div class="contact-grid" style="display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start;">
       <div>
-        <div style="display:flex;align-items:center;gap:9px;padding:14px 18px;background:#151029;border:1px solid rgba(34,197,94,.15);border-radius:10px;margin-bottom:2rem;">
+        <div style="display:flex;align-items:center;gap:9px;padding:14px 18px;background:#141414;border:1px solid rgba(34,197,94,.15);border-radius:10px;margin-bottom:2rem;">
           <div style="width:8px;height:8px;background:#22c55e;border-radius:50%;animation:pulse 2.5s ease-in-out infinite;flex-shrink:0;"></div>
           <div><div style="font-size:13px;font-weight:500;">Currently available</div><div style="font-size:11px;color:rgba(255,255,255,.3);margin-top:2px;">Remote & Saudi Arabia</div></div>
         </div>
 
         <div style="display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem;">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqibbilal188@gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#151029;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqibbilal188@gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#141414;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
             <svg width="16" height="16" fill="none" stroke="var(--accent)" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
             <div><div style="font-size:12px;color:rgba(255,255,255,.3);font-family:'JetBrains Mono',monospace;margin-bottom:2px;">EMAIL</div><div style="font-size:13px;color:rgba(255,255,255,.7);">aqibbilal188@gmail.com</div></div>
           </a>
-          <a href="tel:+966536849821" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#151029;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
+          <a href="tel:+966536849821" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#141414;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
             <svg width="16" height="16" fill="none" stroke="var(--accent)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.28h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6.91 6.91l1.08-1.08a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <div><div style="font-size:12px;color:rgba(255,255,255,.3);font-family:'JetBrains Mono',monospace;margin-bottom:2px;">SAUDI ARABIA 🇸🇦</div><div style="font-size:13px;color:rgba(255,255,255,.7);">+966 53 684 9821</div></div>
           </a>
-          <a href="tel:+918106471131" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#151029;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
+          <a href="tel:+918106471131" style="display:flex;align-items:center;gap:12px;padding:14px 18px;background:#141414;border:1px solid rgba(255,255,255,.07);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .2s;" onmouseover="this.style.borderColor='rgba(114,91,250,.25)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)'">
             <svg width="16" height="16" fill="none" stroke="var(--accent)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.28h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6.91 6.91l1.08-1.08a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <div><div style="font-size:12px;color:rgba(255,255,255,.3);font-family:'JetBrains Mono',monospace;margin-bottom:2px;">INDIA 🇮🇳</div><div style="font-size:13px;color:rgba(255,255,255,.7);">+91 81064 71131</div></div>
           </a>
@@ -1113,25 +1266,83 @@ window.closeV=()=>{const v=document.getElementById('vp');v.pause();v.src='';docu
 document.getElementById('vmodal').addEventListener('click',e=>{if(e.target===document.getElementById('vmodal'))closeV();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('vmodal').classList.contains('open'))closeV();});
 
-// Reviews on phones: a third row so the tilted wall stays filled
+// Reviews: 3D orbit carousel — turns on its own continuously; drag/swipe, buttons and arrow keys also work
 (function(){
-  const wall=document.querySelector('.rv-wall'); if(!wall) return;
-  const ra=wall.querySelector('.rv-row');
-  const extra=ra.cloneNode(true);
-  extra.classList.add('rv-extra'); extra.setAttribute('aria-hidden','true');
-  extra.querySelector('.rv-strip').style.animationDelay='-35s';
-  wall.appendChild(extra);
+  const orb=document.getElementById('orb'); if(!orb) return;
+  const ring=document.getElementById('orbRing'), cards=[...ring.children], n=cards.length, step=360/n;
+  const idxEl=document.getElementById('orbIdx');
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SPEED=reduce?0:-6;            // degrees per second (one review every ~4s)
+  let a=0, target=null, dragging=false, lastX=0, vel=0, hover=false, visible=false, front=-1, raf=0, last=0, R=900;
+  function layout(){
+    const w=cards[0].offsetWidth, gap=w<340?26:40;
+    R=Math.round((w+gap)/(2*Math.tan(Math.PI/n)));
+    orb.style.setProperty('--R',R+'px');
+    cards.forEach((c,i)=>{ c.style.transform='rotateY('+(i*step)+'deg) translateZ('+R+'px)'; });
+  }
+  function render(){
+    ring.style.transform='rotateY('+a.toFixed(3)+'deg)';
+    let best=0, bestD=999;
+    cards.forEach((c,i)=>{
+      const d=((i*step+a)%360+540)%360-180, ad=Math.abs(d);
+      if(ad<bestD){bestD=ad;best=i;}
+      c.style.opacity=ad>100?0:Math.max(.15,Math.cos(ad*Math.PI/180)*1.1).toFixed(3);
+      c.style.pointerEvents=ad<step/2?'auto':'none';
+    });
+    if(best!==front){ if(front>=0) cards[front].classList.remove('is-front'); cards[best].classList.add('is-front'); front=best;
+      idxEl.textContent=String(best+1).padStart(2,'0'); }
+  }
+  function tick(t){
+    const dt=last?Math.min(.05,(t-last)/1000):0; last=t;
+    if(!dragging){
+      if(target!==null){ a+=(target-a)*(reduce?1:Math.min(1,dt*6)); if(Math.abs(target-a)<.05){ a=target; target=null; } }
+      else a+=SPEED*(hover?.3:1)*dt;   // keeps moving; slows down while the mouse is over it
+    }
+    render();
+    raf=(visible || target!==null || dragging) ? requestAnimationFrame(tick) : 0;
+    if(!raf) last=0;
+  }
+  function go(){ if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
+  function snapTo(t){ target=Math.round(t/step)*step; go(); }
+  const next=()=>snapTo((target??a)-step), prev=()=>snapTo((target??a)+step);
+  document.getElementById('orbNext').addEventListener('click',e=>{e.stopPropagation();next();});
+  document.getElementById('orbPrev').addEventListener('click',e=>{e.stopPropagation();prev();});
+  orb.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();next();} else if(e.key==='ArrowLeft'){e.preventDefault();prev();} });
+  orb.addEventListener('pointerenter',e=>{ if(e.pointerType==='mouse') hover=true; });
+  orb.addEventListener('pointerleave',()=>{ hover=false; });
+  orb.addEventListener('pointerdown',e=>{
+    if(e.target.closest('.orb-btn')) return;
+    dragging=true; target=null; lastX=e.clientX; vel=0; orb.setPointerCapture(e.pointerId); go();
+  });
+  orb.addEventListener('pointermove',e=>{
+    if(!dragging) return;
+    const dx=e.clientX-lastX; lastX=e.clientX;
+    const d=dx*(360/(2*Math.PI*R))*1.1; a+=d; vel=d;
+  });
+  const end=()=>{ if(!dragging) return; dragging=false; snapTo(a+Math.max(-step*2,Math.min(step*2,vel*8))); };
+  orb.addEventListener('pointerup',end); orb.addEventListener('pointercancel',end);
+  new IntersectionObserver(es=>{ visible=es[0].isIntersecting; if(visible) go(); },{threshold:.15}).observe(orb);
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden && visible) go(); });
+  window.addEventListener('resize',()=>{ layout(); render(); });
+  layout(); render();
 })();
 
-// Video testimonials: silent preview on hover, full video with sound on click
-document.querySelectorAll('.vt').forEach(b=>{
-  const v=b.querySelector('video');
-  b.addEventListener('click',()=>{v.pause();openV(b.dataset.src,b);});
-  if(!reduceMotion&&matchMedia('(hover: hover)').matches){
-    b.addEventListener('mouseenter',()=>{v.play().catch(()=>{});});
-    b.addEventListener('mouseleave',()=>{v.pause();});
-  }
-});
+// Video testimonials: silent previews play by themselves while on screen; click opens the full video with sound
+(function(){
+  const tiles=[...document.querySelectorAll('.vt')];
+  const inView=new Set();
+  const modalOpen=()=>document.getElementById('vmodal').classList.contains('open');
+  const sync=()=>tiles.forEach(b=>{
+    const v=b.querySelector('video');
+    if(!reduceMotion && inView.has(b) && !modalOpen() && !document.hidden){ v.muted=true; v.play().catch(()=>{}); }
+    else v.pause();
+  });
+  tiles.forEach(b=>b.addEventListener('click',()=>{ b.querySelector('video').pause(); openV(b.dataset.src,b); sync(); }));
+  const io=new IntersectionObserver(es=>{ es.forEach(e=>e.isIntersecting?inView.add(e.target):inView.delete(e.target)); sync(); },{threshold:.3});
+  tiles.forEach(b=>io.observe(b));
+  document.addEventListener('visibilitychange',sync);
+  const close=window.closeV; window.closeV=()=>{ close(); sync(); };
+})();
 
 /* ── THREE.JS: subtle particle background ── */
 if(typeof THREE!=='undefined'&&!reduceMotion){
@@ -1421,9 +1632,36 @@ document.getElementById('cf').addEventListener('submit',function(e){
   e.preventDefault();
   const b=document.getElementById('sb');
   b.textContent='Message sent ✓'; b.style.background='#22c55e'; b.style.color='#fff';
-  setTimeout(()=>{b.textContent='Send message';b.style.background='var(--accent)';b.style.color='#0a011a';this.reset();},3000);
+  setTimeout(()=>{b.textContent='Send message';b.style.background='var(--accent)';b.style.color='#0a0a0a';this.reset();},3000);
 });
 
+})();
+</script>
+<script>
+/* hero portrait: pointer-driven 3D tilt */
+(function(){
+  var st=document.getElementById('h3d'); if(!st) return;
+  /* colour spotlight: only the area around the cursor / finger shows colour */
+  var pp=document.getElementById('h3dPerson'), offT=0;
+  function spot(e){
+    var r=pp.getBoundingClientRect();
+    pp.style.setProperty('--mx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');
+    pp.style.setProperty('--my',((e.clientY-r.top)/r.height*100).toFixed(1)+'%');
+    clearTimeout(offT); pp.classList.add('spot-on');
+  }
+  st.addEventListener('pointermove',spot);
+  st.addEventListener('pointerdown',spot);
+  st.addEventListener('pointerleave',function(){ pp.classList.remove('spot-on'); });
+  st.addEventListener('pointerup',function(e){ if(e.pointerType!=='mouse') offT=setTimeout(function(){ pp.classList.remove('spot-on'); },1200); });
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(hover: hover)').matches) return;
+  var sc=st.querySelector('.h3d-scene'), hero=st.closest('section'), raf=0, x=0, y=0;
+  hero.addEventListener('pointermove',function(e){
+    var r=st.getBoundingClientRect();
+    x=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width)));
+    y=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height)));
+    if(!raf) raf=requestAnimationFrame(function(){ raf=0; sc.style.setProperty('--ry',(x*14).toFixed(2)+'deg'); sc.style.setProperty('--rx',(-y*10).toFixed(2)+'deg'); });
+  });
+  hero.addEventListener('pointerleave',function(){ sc.style.setProperty('--ry','0deg'); sc.style.setProperty('--rx','0deg'); });
 })();
 </script>
 </body>
