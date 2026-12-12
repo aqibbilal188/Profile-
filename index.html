@@ -168,11 +168,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 /* ── HERO LAYOUT ── */
 .hero-inner {
-  position: relative; z-index: 5; width: 100%; max-width: 1120px;
+  position: relative; z-index: 5; width: 100%; max-width: 1280px;
   padding: 6rem 2rem 5rem; text-align: center;
   display: flex; flex-direction: column; align-items: center; gap: 2.5rem;
 }
-.hero-photo { position: relative; width: min(360px, 88vw); }
+.hero-photo { position: relative; width: min(440px, 96vw); }
 /* 3D portrait stage */
 .h3d { position: relative; aspect-ratio: 1 / 1.08; perspective: 1100px; }
 .h3d-scene { position: absolute; inset: 0; transform-style: preserve-3d;
@@ -230,7 +230,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 @media (max-width: 520px) {
   .h3d-chip span { font-size: 10.5px; padding: 6px 10px; }
-  .h3d-chip.c1 { left: -2%; } .h3d-chip.c2 { right: 3%; } .h3d-chip.c3 { right: 0; }
+  .h3d-chip.c1 { left: 5%; } .h3d-chip.c2 { right: 5%; } .h3d-chip.c3 { right: 6%; }
 }
 @media (prefers-reduced-motion: reduce) {
   .h3d-ring i, .h3d-chip span { animation: none; }
@@ -238,10 +238,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 @media (min-width: 960px) {
   .hero-inner {
-    display: grid; grid-template-columns: 1.15fr .85fr; align-items: center;
-    gap: 4.5rem; text-align: left; padding-top: 7rem;
+    display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+    gap: 2.5rem; text-align: left; padding-top: 7rem;
   }
-  .hero-photo { order: 2; width: 100%; max-width: 470px; justify-self: end; }
+  .h3d-chip.c1 { left: 6%; top: 15%; }
+  .h3d-chip.c2 { right: 1%; }
+  .h3d-chip.c3 { right: 4%; }
+  .hero-photo { order: 2; width: 100%; max-width: min(660px, calc((100vh - 180px) / 1.08)); justify-self: end; }
   .hero-text > div { justify-content: flex-start !important; }
   .hero-text p { margin-left: 0 !important; }
   .hero-text h1 { font-size: clamp(4rem, 7.2vw, 6.8rem) !important; }
@@ -1638,7 +1641,7 @@ document.getElementById('cf').addEventListener('submit',function(e){
 })();
 </script>
 <script>
-/* hero portrait: pointer-driven 3D tilt */
+/* hero portrait: colour spotlight (photo itself stays still) */
 (function(){
   var st=document.getElementById('h3d'); if(!st) return;
   /* colour spotlight: only the area around the cursor / finger shows colour */
@@ -1653,15 +1656,6 @@ document.getElementById('cf').addEventListener('submit',function(e){
   st.addEventListener('pointerdown',spot);
   st.addEventListener('pointerleave',function(){ pp.classList.remove('spot-on'); });
   st.addEventListener('pointerup',function(e){ if(e.pointerType!=='mouse') offT=setTimeout(function(){ pp.classList.remove('spot-on'); },1200); });
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(hover: hover)').matches) return;
-  var sc=st.querySelector('.h3d-scene'), hero=st.closest('section'), raf=0, x=0, y=0;
-  hero.addEventListener('pointermove',function(e){
-    var r=st.getBoundingClientRect();
-    x=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width)));
-    y=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height)));
-    if(!raf) raf=requestAnimationFrame(function(){ raf=0; sc.style.setProperty('--ry',(x*14).toFixed(2)+'deg'); sc.style.setProperty('--rx',(-y*10).toFixed(2)+'deg'); });
-  });
-  hero.addEventListener('pointerleave',function(){ sc.style.setProperty('--ry','0deg'); sc.style.setProperty('--rx','0deg'); });
 })();
 </script>
 </body>
